@@ -18,7 +18,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "dependencies": {
-    "@hots/core": "workspace:*"
+    "@hots/core": "0.1.0"
   },
   "devDependencies": {
     "tsup": "^8.0.0",

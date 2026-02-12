@@ -12,6 +12,7 @@ TypeScript-first monorepo for a Heroes of the Storm overlay platform using Svelt
 ## Quick start
 
 ```bash
+nvm use
 npm install
 npm run dev
 ```
