@@ -1,0 +1,12 @@
+node_modules
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+build
+dist
+coverage
+
+.svelte-kit
+apps/desktop/src-tauri/target
+.DS_Store
